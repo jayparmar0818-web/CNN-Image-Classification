@@ -1,0 +1,10 @@
+{
+  "test_accuracy": 0.7935000061988831,
+  "test_loss": 0.7082144021987915,
+  "macro_precision": 0.8018548944871056,
+  "macro_recall": 0.7935,
+  "macro_f1": 0.7907499748060056,
+  "weighted_f1": 0.7907499748060056,
+  "top_3_accuracy": 0.9563,
+  "test_count": 10000
+}

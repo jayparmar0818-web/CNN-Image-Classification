@@ -1,0 +1,69 @@
+{
+  "total_images": 60000,
+  "image_dimensions": [
+    32,
+    32
+  ],
+  "colour_channels": 3,
+  "classes": [
+    "Airplane",
+    "Automobile",
+    "Bird",
+    "Cat",
+    "Deer",
+    "Dog",
+    "Frog",
+    "Horse",
+    "Ship",
+    "Truck"
+  ],
+  "source": "https://www.cs.toronto.edu/~kriz/cifar.html",
+  "seed": 42,
+  "splits": {
+    "train": {
+      "count": 45000,
+      "class_distribution": {
+        "Airplane": 4500,
+        "Automobile": 4500,
+        "Bird": 4500,
+        "Cat": 4500,
+        "Deer": 4500,
+        "Dog": 4500,
+        "Frog": 4500,
+        "Horse": 4500,
+        "Ship": 4500,
+        "Truck": 4500
+      }
+    },
+    "validation": {
+      "count": 5000,
+      "class_distribution": {
+        "Airplane": 500,
+        "Automobile": 500,
+        "Bird": 500,
+        "Cat": 500,
+        "Deer": 500,
+        "Dog": 500,
+        "Frog": 500,
+        "Horse": 500,
+        "Ship": 500,
+        "Truck": 500
+      }
+    },
+    "test": {
+      "count": 10000,
+      "class_distribution": {
+        "Airplane": 1000,
+        "Automobile": 1000,
+        "Bird": 1000,
+        "Cat": 1000,
+        "Deer": 1000,
+        "Dog": 1000,
+        "Frog": 1000,
+        "Horse": 1000,
+        "Ship": 1000,
+        "Truck": 1000
+      }
+    }
+  }
+}

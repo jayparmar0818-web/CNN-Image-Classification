@@ -1,0 +1,10 @@
+{
+  "python": "3.10.6",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "logical_cpus": 12,
+  "ram_gib": 15.27008056640625,
+  "tensorflow": "2.18.0",
+  "gpu_devices": [],
+  "physical_gpu": "NVIDIA RTX 3050 Laptop 4 GiB",
+  "execution": "native Windows CPU"
+}

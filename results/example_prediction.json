@@ -1,0 +1,31 @@
+{
+  "predicted_class": "Automobile",
+  "confidence": 0.8127809166908264,
+  "probabilities": {
+    "Airplane": 0.00015715752670075744,
+    "Automobile": 0.8127809166908264,
+    "Bird": 0.00016729441995266825,
+    "Cat": 7.756707418593578e-06,
+    "Deer": 1.3713792213820852e-05,
+    "Dog": 2.3587268515257165e-05,
+    "Frog": 1.2601129128597677e-05,
+    "Horse": 6.002421650919132e-05,
+    "Ship": 0.003668538760393858,
+    "Truck": 0.1831084042787552
+  },
+  "top_three": [
+    {
+      "class": "Automobile",
+      "probability": 0.8127809166908264
+    },
+    {
+      "class": "Truck",
+      "probability": 0.1831084042787552
+    },
+    {
+      "class": "Ship",
+      "probability": 0.003668538760393858
+    }
+  ],
+  "inference_seconds": 0.03024389999336563
+}

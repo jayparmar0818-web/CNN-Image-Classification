@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "tests": {
+    "tests": 21,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "completed_epochs": 40,
+  "checks": {
+    "data_split_disjoint": true,
+    "official_test_count": 10000,
+    "report_class_order": true,
+    "final_weights_equal_global_best": true,
+    "history_matches_metadata": true,
+    "confusion_matrix_matches_accuracy": true,
+    "generated_figures_valid": 10,
+    "prediction_real_checkpoint": true,
+    "notebook_executed_without_errors": true
+  },
+  "dashboard": {
+    "url": "http://127.0.0.1:8502",
+    "sections_runtime_checked": 7,
+    "browser_desktop_viewport": [
+      1280,
+      720
+    ],
+    "real_prediction_reset_and_chart": "confirmed",
+    "browser_upload_interaction": "unverified: file chooser automation timed out",
+    "mobile_visual_check": "evaluation reports checked at 390x844; remaining mobile flows unverified",
+    "console": "No application errors observed; Streamlit/Vega framework warnings observed",
+    "uploaded_file_app_runtime": "confirmed with a real Streamlit UploadedFile object"
+  },
+  "limitations": [
+    "Ten closed classes; confidence is not calibrated",
+    "Native Windows CPU training",
+    "Browser file-upload interaction was not verified; decoding and validation passed automated tests",
+    "No separate controlled hyperparameter ablations were performed"
+  ]
+}
